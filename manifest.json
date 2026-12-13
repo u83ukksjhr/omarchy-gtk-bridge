@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.u83ukksjhr.gtk-bridge",
+  "name": "GTK Bridge",
+  "version": "1.0.0",
+  "author": "Brisk Robin",
+  "license": "MIT",
+  "description": "Generates GTK3 and GTK4/libadwaita CSS from the active Omarchy theme so GTK apps follow the desktop palette instead of stock Adwaita.",
+  "kinds": ["service"],
+  "entryPoints": {
+    "service": "Service.qml"
+  },
+  "keepLoaded": true
+}
